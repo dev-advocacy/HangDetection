@@ -1,0 +1,2 @@
+call "C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Auxiliary\Build\vcvars64.bat"
+"C:\Program Files\Microsoft Visual Studio\18\Professional\VC\vcpkg\vcpkg.exe" install --triplet x64-windows --vcpkg-root "C:\Program Files\Microsoft Visual Studio\18\Professional\VC\vcpkg" --x-manifest-root="D:\DEV\DEV.3DS\HangDetection" --x-install-root="D:\DEV\DEV.3DS\HangDetection\vcpkg_installed\x64-windows"

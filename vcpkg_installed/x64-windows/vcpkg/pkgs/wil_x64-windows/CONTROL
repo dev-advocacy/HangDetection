@@ -1,0 +1,7 @@
+Package: wil
+Version: 1.0.260126.7
+Depends: vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 82ca0186387a52bf3d761de72e79bbec6d990b435003949235b8ffc19d9f6c0a
+Description: The Windows Implementation Libraries (WIL) is a header-only C++ library created to make life easier for developers on Windows through readable type-safe C++ interfaces for common Windows coding patterns.

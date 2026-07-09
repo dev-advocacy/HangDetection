@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project>
+  <PropertyGroup>
+    <VcpkgEnableManifest>true</VcpkgEnableManifest>
+    <VcpkgRoot>C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\vcpkg</VcpkgRoot>
+    <VcpkgManifestRoot>$(MSBuildThisFileDirectory)</VcpkgManifestRoot>
+    <VcpkgTriplet>x64-windows</VcpkgTriplet>
+    <VcpkgHostTriplet>x64-windows</VcpkgHostTriplet>
+    <VcpkgAdditionalInstallOptions>--overlay-triplets=&quot;$(MSBuildThisFileDirectory)triplets&quot;</VcpkgAdditionalInstallOptions>
+  </PropertyGroup>
+</Project>
+

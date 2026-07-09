@@ -1,0 +1,9 @@
+﻿{
+  "$schema": "https://raw.githubusercontent.com/microsoft/vcpkg-tool/main/docs/vcpkg.schema.json",
+  "name": "hangdetection",
+  "version": "1.0.0",
+  "builtin-baseline": "301856f5f2824f788a3ffa6332293861cccd23b4",
+  "dependencies": [
+    "wil"
+  ]
+}
